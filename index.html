@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>BODMAS Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🎯 BODMAS Game</h1>
+
+<input type="text" id="username" placeholder="Enter your name">
+
+<div id="question"></div>
+
+<div class="options">
+    <button></button>
+    <button></button>
+    <button></button>
+    <button></button>
+</div>
+
+<p id="result"></p>
+<p id="score">Score: 0</p>
+
+<button onclick="showSteps()">Show Steps</button>
+<button onclick="nextQuestion()">Next</button>
+<button onclick="saveScore()">Save Score</button>
+
+<div id="steps"></div>
+
+<br><br>
+<a href="leaderboard.php" target="_blank">🏆 View Leaderboard</a>
+
+<script src="script.js"></script>
+
+</body>
+</html>
